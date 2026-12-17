@@ -335,7 +335,7 @@ tbody tr:hover{background:#f4f2e9}
       </div>
       <div><div class="brand-name">随机地址</div><div class="brand-sub">ADDRESS GENERATOR</div></div>
     </a>
-    <nav class="nav-right"><a href="https://github.com/EnochKingsley83/random_address" target="_blank" rel="noopener">GitHub ↗</a><span>REAL PLACES · RANDOM PROFILES</span></nav>
+    <nav class="nav-right"><a href="https://github.com/hamiltionlancaster/random_address" target="_blank" rel="noopener">GitHub ↗</a><span>REAL PLACES · RANDOM PROFILES</span></nav>
   </header>
 
   <section class="hero">
